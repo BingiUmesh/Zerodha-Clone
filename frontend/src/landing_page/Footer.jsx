@@ -1,5 +1,4 @@
 import React from "react";
-import logo from "../../public/media/images/logo.svg";
 import "./landing_page.css";
 
 function Footer() {
@@ -8,7 +7,7 @@ function Footer() {
       <div className="container border-top mt-5">
         <div className="row mt-5">
           <div className="col">
-            <img src={logo} alt="" style={{ width: "50" }} />
+            <img src="/media/images/logo.svg" alt="" style={{ width: "50%" }} />
             <p className="text-muted ts-5 mt-2" style={{ fontSize: "15px" }}>
               &copy; 2010 - 2025, Zerodha Broking Ltd. <br />
               All rights reserved.

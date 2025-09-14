@@ -1,6 +1,6 @@
 import React from "react";
-import logo from "../../public/media/images/logo.svg";
 import "./landing_page.css";
+import { Link } from "react-router-dom";
 
 function Navbar() {
   return (
@@ -9,9 +9,9 @@ function Navbar() {
       style={{ backgroundColor: "#FFF" }}
     >
       <div class="container p-2">
-        <a class="navbar-brand" href="#">
-          <img src={logo} alt="" style={{ width: "30%" }} />
-        </a>
+        <Link class="navbar-brand" to="/">
+          <img src="/media/images/logo.svg" alt="" style={{ width: "30%" }} />
+        </Link>
         <button
           class="navbar-toggler"
           type="button"
@@ -27,29 +27,29 @@ function Navbar() {
           <form class="d-flex" role="search">
             <ul class="navbar-nav me-auto mb-2 mb-lg-0">
               <li class="nav-item">
-                <a class="nav-link" aria-current="page" href="#">
+                <Link class="nav-link" aria-current="page" to="/signup">
                   Signup
-                </a>
+                </Link>
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="#">
+                <Link class="nav-link" to="/about">
                   About
-                </a>
+                </Link>
               </li>
               <li class="nav-item">
-                <a class="nav-link" aria-current="page" href="#">
+                <Link class="nav-link" aria-current="page" to="/product">
                   Product
-                </a>
+                </Link>
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="#">
+                <Link class="nav-link" to="/pricing">
                   Pricing
-                </a>
+                </Link>
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="#">
+                <Link class="nav-link" to="/support">
                   Support
-                </a>
+                </Link>
               </li>
             </ul>
           </form>
